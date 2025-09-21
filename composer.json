@@ -1,0 +1,30 @@
+{
+  "name": "designerkarten/dwk-api-v1-printjobs",
+  "description": "PHP client for the DWK Printjobs API",
+  "author": "wwaz",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "guzzlehttp/guzzle": "^7.8",
+    "ext-json": "*",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "Designerkarten\\DWK\\Api\\Printjobs\\": "src/"
+    },
+    "files": [
+      "bootstrap/index.php"
+    ]
+  },
+  "authors": [
+    {
+      "name": "DWK",
+      "role": "Developer"
+    }
+  ],
+  "require-dev": {
+    "phpstan/phpstan": "^2.1"
+  }
+}
