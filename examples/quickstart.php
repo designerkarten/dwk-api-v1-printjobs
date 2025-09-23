@@ -41,7 +41,7 @@ try {
     // Status 2 - Auftrag abgelehnt
     // $response = $client->reject(
     //     env('PRINTJOB_TEST_ID'), 
-    //     'Bla, bla'
+    //     'Ein guter Grund'
     // );
     // header('Content-Type: application/json');
     // exit($response->toJson());
@@ -52,8 +52,6 @@ try {
     // );
     // header('Content-Type: application/json');
     // exit($response->toJson());
-
-    
 
     // Status 500 - Versandlabel erstellt
     // $response = $client->shippingLabelCreated(
@@ -69,18 +67,6 @@ try {
     // );
     // header('Content-Type: application/json');
     // exit($response->toJson());
-
-// } catch (ApiException $e) {
-//     if ($e->getResponseJson() !== null) {
-//         header('Content-Type: application/json');
-//         exit(json_encode($e->getResponseJson(), JSON_PRETTY_PRINT));
-//     } elseif ($e->getRawBody() !== null) {
-        
-//         exit($e->getRawBody());
-//     }
-    
-//     exit($e->getMessage());
-// }
 
 } catch (Exception $e) {
     exit($e->getMessage());

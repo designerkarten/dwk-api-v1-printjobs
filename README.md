@@ -85,6 +85,10 @@ $client = new PrintjobsClient(
     env('API_URI'), 
     env('API_TOKEN')
 );
+
+// Getting object map as array
+$map = $client->getObjectMap()->toArray();
+
 ```
 
 ---
