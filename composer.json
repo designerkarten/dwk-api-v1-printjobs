@@ -1,5 +1,5 @@
 {
-  "name": "designerkarten/dwk-api-v1-printjobs",
+  "name": "designerkarten/dwk-api-v1-printjobs-client-php",
   "description": "PHP client for the DWK Printjobs API",
   "author": "wwaz",
   "type": "library",
@@ -12,7 +12,7 @@
   },
   "autoload": {
     "psr-4": {
-      "Designerkarten\\DWK\\Api\\Printjobs\\": "src/"
+      "Designerkarten\\DWK\\Api\\PrintjobsClient\\": "src/"
     },
     "files": [
       "bootstrap/index.php"

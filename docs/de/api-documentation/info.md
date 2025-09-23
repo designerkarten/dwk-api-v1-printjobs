@@ -28,7 +28,7 @@ Authorization: Bearer <TOKEN>
 
 ---
 
-## 🧱 Printjob Objectmap
+## 🧱 Objekt-Referenzdaten abrufen (Objectmap)
 
 Liefert eine Liste der **Referenzdaten**, die innerhalb von Printjobs nur über eine ID referenziert werden.  
 Dazu gehören beispielsweise:

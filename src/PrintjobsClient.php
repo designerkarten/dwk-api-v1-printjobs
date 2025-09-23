@@ -1,10 +1,10 @@
 <?php
 declare (strict_types = 1);
 
-namespace Designerkarten\DWK\Api\Printjobs;
+namespace Designerkarten\DWK\Api\PrintjobsClient;
 
-use Designerkarten\DWK\Api\Printjobs\Enum\PrintjobsStates;
-use Designerkarten\DWK\Api\Printjobs\Exception\ApiException;
+use Designerkarten\DWK\Api\PrintjobsClient\Enum\PrintjobsStates;
+use Designerkarten\DWK\Api\PrintjobsClient\Exception\ApiException;
 use GuzzleHttp\Client as GuzzleClient;
 use GuzzleHttp\ClientInterface;
 use GuzzleHttp\Exception\GuzzleException;

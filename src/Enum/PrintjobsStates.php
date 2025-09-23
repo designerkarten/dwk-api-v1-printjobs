@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace Designerkarten\DWK\Api\Printjobs\Enum;
+namespace Designerkarten\DWK\Api\PrintjobsClient\Enum;
 
 enum PrintjobsStates: int
 {

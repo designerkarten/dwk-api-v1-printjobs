@@ -1,7 +1,7 @@
 <?php
 declare (strict_types = 1);
 
-namespace Designerkarten\DWK\Api\Printjobs;
+namespace Designerkarten\DWK\Api\PrintjobsClient;
 
 use Psr\Http\Message\ResponseInterface;
 

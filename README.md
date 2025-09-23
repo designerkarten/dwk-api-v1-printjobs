@@ -43,7 +43,7 @@ composer require designerkarten/dwk-api-printjobs
 
 Autoloading via **PSR-4**:
 - Namespace root: `Designerkarten\DWK\Api\`
-- Main class: `Designerkarten\DWK\Api\Printjobs\PrintjobsClient`
+- Main class: `Designerkarten\DWK\Api\PrintjobsClient\PrintjobsClient`
 
 ---
 
@@ -74,7 +74,7 @@ PRINTJOB_TEST_YOUR_JOB_ID=893292832
 <?php
 require __DIR__ . '/vendor/autoload.php';
 
-use Designerkarten\DWK\Api\Printjobs\PrintjobsClient;
+use Designerkarten\DWK\Api\PrintjobsClient\PrintjobsClient;
 use Designerkarten\DWK\Api\Exception\ApiException;
 
 $dotenv = Dotenv\Dotenv::createImmutable(dirname(__DIR__));

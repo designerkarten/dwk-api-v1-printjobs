@@ -8,8 +8,8 @@ require __DIR__ . '/../vendor/autoload.php';
 $dotenv = Dotenv\Dotenv::createImmutable(dirname(__DIR__));
 $dotenv->load();
 
-use Designerkarten\DWK\Api\Printjobs\PrintjobsClient;
-use Designerkarten\DWK\Api\Printjobs\Exception\ApiException;
+use Designerkarten\DWK\Api\PrintjobsClient\PrintjobsClient;
+use Designerkarten\DWK\Api\PrintjobsClient\Exception\ApiException;
 
 $client = new PrintjobsClient(
     env('API_URI'), 
