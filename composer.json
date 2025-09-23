@@ -1,7 +1,7 @@
 {
   "name": "designerkarten/dwk-api-v1-printjobs-client-php",
   "description": "PHP client for the DWK Printjobs API",
-  "author": "wwaz",
+  "author": "wwaz1",
   "type": "library",
   "license": "MIT",
   "require": {
