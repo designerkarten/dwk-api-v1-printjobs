@@ -38,7 +38,7 @@ $response = $client->confirm(
 
 Als Library:
 ```bash
-composer require designerkarten/dwk-api-printjobs
+composer require designerkarten/dwk-api-v1-printjobs-client-php
 ```
 
 

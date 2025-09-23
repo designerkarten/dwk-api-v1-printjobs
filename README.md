@@ -38,7 +38,7 @@ $response = $client->confirm(
 
 As a library:
 ```bash
-composer require designerkarten/dwk-api-printjobs
+composer require designerkarten/dwk-api-v1-printjobs-client-php
 ```
 
 Autoloading via **PSR-4**:
