@@ -1,4 +1,4 @@
-# DWK Printjobs PHP Client
+# DWK Printjobs Client PHP
 
 This PHP client makes it easy for you as a print partner to access our API. It allows you to a) submit status updates, b) view the status history of a job being produced at your end, and c) retrieve all object data relevant for handling our print jobs – thereby creating a clear, efficient interface for collaboration.
 
