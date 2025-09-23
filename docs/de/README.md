@@ -57,8 +57,8 @@ API_URI=
 API_TOKEN=
 
 # Just for testing
-PRINTJOB_TEST_ID=292839
-PRINTJOB_TEST_YOUR_JOB_ID=893292832
+PRINTJOB_TEST_ID=
+PRINTJOB_TEST_YOUR_JOB_ID=
 ```
 
 **Bedeutung:**
@@ -88,6 +88,10 @@ $client = new PrintjobsClient(
     env('API_URI'), 
     env('API_TOKEN')
 );
+
+// Getting object map as array
+$map = $client->getObjectMap()->toArray();
+
 ```
 
 ---
