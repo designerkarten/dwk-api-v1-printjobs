@@ -193,4 +193,4 @@ $response->toJson(); // {"error":{"message":"Printjob 30920942 does not exist","
 ---
 
 ## License
-No license
+MIT
