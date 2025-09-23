@@ -75,7 +75,7 @@ PRINTJOB_TEST_YOUR_JOB_ID=893292832
 require __DIR__ . '/vendor/autoload.php';
 
 use Designerkarten\DWK\Api\PrintjobsClient\PrintjobsClient;
-use Designerkarten\DWK\Api\Exception\ApiException;
+use Designerkarten\DWK\Api\PrintjobsClient\ExceptionApiException;
 
 $dotenv = Dotenv\Dotenv::createImmutable(dirname(__DIR__));
 $dotenv->load();
